@@ -1,2 +1,2 @@
 # WeatherApp
-Basic weather app, nothing fancy
+Built A basic weatherAPP using node and express
